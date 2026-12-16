@@ -69,7 +69,7 @@ const Home=()=>{
       {/* adding social media icons */}
      
         <div className="home_social-media-icons">    
-              <a href="https://www.linkedin.com/in/sourav-mohanta-756815223/" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.linkedin.com/in/souravmohanta21/" target="_blank" rel="noopener noreferrer">
                   <FontAwesomeIcon icon={faLinkedin} size="lg" />
                </a>
                <a href="https://github.com/sourav-sm" target="_blank" rel="noopener noreferrer">
